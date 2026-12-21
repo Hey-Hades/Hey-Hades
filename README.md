@@ -1,172 +1,151 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=7C3AED,38BDF8&height=150&section=header&animation=twinkling" width="100%" />
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Great+Vibes&weight=400&size=75&pause=1000&color=ffffff&center=true&vCenter=true&width=600&height=100&lines=Himanshu+Sharma" alt="Himanshu Sharma" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Great+Vibes&size=72&duration=3500&pause=2000&color=8B9DB5&center=true&vCenter=true&repeat=false&width=650&height=115&lines=Himanshu+Sharma" alt="Himanshu Sharma" />
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Engineer;Full-Stack+Developer;AI%2FML+Enthusiast" alt="Typing SVG" />
-
-<br /><br />
-
-  <img src="https://img.shields.io/badge/B.Tech-Computer_Engineering-7C3AED?style=plastic&logo=codeforces&logoColor=white" />
-  <img src="https://img.shields.io/badge/IIIT-Bhubaneswar-5B21B6?style=plastic&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bhubaneswar-India-38BDF8?style=plastic&logo=google-maps&logoColor=white" />
-
-<br /><br />
-
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=plastic&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:himanshusharmazen@gmail.com">
-    <img src="https://img.shields.io/badge/Email-DB2777?style=plastic&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Hey-Hades">
-    <img src="https://img.shields.io/badge/GitHub-111827?style=plastic&logo=github&logoColor=white" />
-  </a>
-
-<br /><br />
-
-  <img src="https://komarev.com/ghpvc/?username=Hey-Hades&color=7C3AED&style=plastic&label=PROFILE+VIEWS" />
-
-</div>
-
-<br />
-
----
-
-## 👨‍💻 About Me
-
-I'm a **Computer Engineering student at IIIT Bhubaneswar (2023–2027)** interested in **software engineering, full-stack development, backend systems, and AI/ML**.
-
-I enjoy building real-world applications using **React, Node.js, C++, Python, databases, WebSockets, and LLMs**.
-
-Currently focused on **DSA, backend engineering, system design, and building production-oriented projects**.
-
-**Open To:** SDE Internships · Backend / Full-Stack Roles · Open Source · AI/ML
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,java,js,ts,python,html,css,tailwind" />
+<samp>
+Software Engineering &nbsp; / &nbsp; Backend Systems &nbsp; / &nbsp; Applied AI
+</samp>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,postgres,supabase,git,github" />
+<a href="https://himanshusharmazen-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/himanshu-sharma-b98b62256"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:himanshusharmazen@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
----
+<br/>
 
-## 🚀 Featured Projects
+## About
 
-<details>
-<summary><b>🏁 CodeRace — Real-Time Multiplayer Coding Platform</b></summary>
+I'm Himanshu, a final-year Computer Engineering student at
+**IIIT Bhubaneswar** (2023–2027).
 
-<br />
+I build full-stack applications, real-time systems and AI-powered
+developer tools. I'm particularly interested in what happens behind
+the interface — how systems communicate, handle failures and
+maintain consistency.
 
-* **Stack:** React, Node.js, Socket.io, Monaco Editor, Judge0, Supabase, Gemini
-* Real-time **1v1 coding races** with synchronized race state
-* Multi-language code execution using **Judge0**
-* Server-authoritative race lifecycle and submission handling
-* AI-powered code review and hints
-* WebSocket-based live progress synchronization
+Recently, I've been working on multiplayer coding environments,
+peer-to-peer file transfers and reliable natural language-to-SQL
+generation.
 
-🔗 **[View Source](https://github.com/Hey-Hades)**
+Currently exploring **system design, distributed systems and
+LLM evaluation**.
 
-</details>
+Open to software engineering internships and graduate roles.
 
-<details>
-<summary><b>📦 StashIt — Cross-Device Data Sharing Platform</b></summary>
+<br/>
 
-<br />
+## Selected Work
 
-* **Stack:** React, Node.js, Express, Supabase, Python, Typer
-* Cross-device file and data sharing using **stash keys**
-* Python CLI for browser-free transfers
-* REST APIs with validation and rate limiting
-* TTL-based automatic data expiration
-* Cloud sharing + **P2P direct transfer**
+### [01 / Multi-Agent Text-to-SQL](https://github.com/Hey-Hades/Multi-Agent-Text2SQL-System)
 
-🔗 **[View Source](https://github.com/Hey-Hades)**
+Natural language to SQL with an iterative generation and
+validation pipeline.
 
-</details>
+- Routes questions through separate models for relevance
+  classification and SQL generation.
+- Validates SQL syntax and schema references using SQLGlot.
+- Evaluates generated queries against the user's original intent.
+- Includes 76 automated unit tests and read-only SQLite access.
 
-<details>
-<summary><b>🤖 Multi-Agent Text2SQL System</b></summary>
+`Python` `LangGraph` `LangChain` `Groq` `SQLGlot` `Pydantic` `pytest`
 
-<br />
+[Source Code ↗](https://github.com/Hey-Hades/Multi-Agent-Text2SQL-System)
 
-* **Stack:** Python, LangGraph, LangChain, SQLGlot
-* Converts natural language into SQL using a multi-agent pipeline
-* Schema-aware SQL generation
-* SQL validation using **SQLGlot**
-* Query refinement and semantic evaluation
-* RAG-based database context retrieval
+<br/>
 
-🔗 **[View Source](https://github.com/Hey-Hades/Multi-Agent-Text2SQL-System)**
+### [02 / CodeRace](https://github.com/Hey-Hades/CodeRace)
 
-</details>
+A real-time competitive programming platform for head-to-head
+coding matches.
 
-<details>
-<summary><b>🧩 Sudoku Engine</b></summary>
+- Synchronizes multiplayer rooms, readiness and live progress
+  through Socket.IO.
+- Supports code execution and evaluation across four languages.
+- Handles player reconnections and ranked matches with Elo updates.
 
-<br />
+`React` `Node.js` `Socket.IO` `PostgreSQL` `Supabase` `OneCompiler`
 
-* **Stack:** React, JavaScript, Tailwind CSS
-* Sudoku generation using **backtracking**
-* Solution-count verification
-* Difficulty-based puzzle generation
-* Real-time validation and undo functionality
+[Source Code ↗](https://github.com/Hey-Hades/CodeRace)
 
-🔗 **[View Source](https://github.com/Hey-Hades)**
+<br/>
 
-</details>
+### [03 / Stash-It](https://github.com/Hey-Hades/Stash-It)
 
----
+Cross-device file and text sharing with cloud storage and direct
+peer-to-peer transfers.
 
-## 🎯 Current Focus
+- Shares files and snippets through one-time or time-limited keys.
+- Supports direct file transfers using WebRTC and Socket.IO signaling.
+- Generates signed URLs for files stored in Supabase.
+
+`React` `Express` `WebRTC` `Socket.IO` `Supabase` `GitHub Actions`
+
+[Source Code ↗](https://github.com/Hey-Hades/Stash-It)
+
+<br/>
+
+### [04 / Sudoku](https://github.com/Hey-Hades/Sudoku)
+
+A browser-based Sudoku engine built around backtracking,
+solution uniqueness and interactive puzzle solving.
+
+`JavaScript` `React` `Tailwind CSS` `Backtracking`
+
+[Source Code ↗](https://github.com/Hey-Hades/Sudoku)
+
+<br/>
+
+## Technical Toolkit
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nodejs,express,tailwind&theme=dark" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,git,githubactions,postman,vercel&theme=dark" />
+
+</div>
+
+<br/>
+
+| Area | Technologies |
+|:---|:---|
+| Languages | C++, Python, JavaScript, SQL, TypeScript |
+| Backend | Node.js, Express.js, REST APIs, Socket.IO, WebRTC |
+| Frontend | React, Next.js, Tailwind CSS |
+| Databases | PostgreSQL, MySQL, SQLite, Supabase |
+| Applied AI | LangGraph, LangChain, Groq, LLM Evaluation |
+| Testing & Automation | pytest, Postman, GitHub Actions, Git |
+
+<br/>
+
+## Certifications
+
+**Oracle Cloud Infrastructure 2025**  
+Generative AI Professional
+
+**Oracle Cloud Infrastructure 2025**  
+AI Foundations Associate
+
+<br/>
+
+## Currently Exploring
 
 ```yaml
-learning:
-  - Data Structures & Algorithms
-  - DBMS, OS & Computer Networks
-  - Backend Engineering
-  - System Design
-
-building:
-  - CodeRace
-  - Real-Time Applications
-  - AI-powered Developer Tools
-
-exploring:
-  - WebSockets
-  - WebRTC / P2P
+engineering:
+  - Low-Level Design
   - Distributed Systems
-  - LLM Applications
+  - Database Internals
 
-open_to:
-  - SDE Internships
-  - Backend / Full-Stack Roles
-  - Open Source
-  - AI/ML Opportunities
-```
+artificial_intelligence:
+  - Agentic Workflows
+  - Retrieval-Augmented Generation
+  - LLM Evaluation
 
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Hey-Hades/Hey-Hades/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
-</div>
-
-<br />
-
----
-
-<div align="center">
-
-### ⚡ Build • Learn • Ship
-
-</div>
+problem_solving:
+  - Data Structures & Algorithms
+  - Competitive Programming
